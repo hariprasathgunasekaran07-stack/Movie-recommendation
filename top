@@ -1,0 +1,15 @@
+top_movies = df.sort_values(
+    "Recommendation_Score",
+    ascending=False
+).head(10)
+
+top_movies[
+    [
+        "Title",
+        "Genre",
+        "Language",
+        "Rating",
+        "Popularity_Score",
+        "Recommendation_Score"
+    ]
+]
