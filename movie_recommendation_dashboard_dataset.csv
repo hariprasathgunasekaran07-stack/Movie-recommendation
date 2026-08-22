@@ -1,0 +1,31 @@
+Title,Genre,Release_Year,Rating,Runtime_Min,Votes,Director,Language,Popularity_Score,Rating_Category,Budget_Million_USD,Revenue_Million_USD,ROI_Percent
+Inception,Sci-Fi|Thriller,2010,8.8,148,829895,Christopher Nolan,English,47.15,Excellent,110,242.8,120.7
+Interstellar,Sci-Fi|Drama,2014,8.7,169,701729,Christopher Nolan,English,43.64,Excellent,187,512.1,173.9
+The Dark Knight,Action|Crime|Drama,2008,9.0,152,1000000,Christopher Nolan,English,52.0,Excellent,100,370.9,270.9
+Avatar,Action|Adventure|Sci-Fi,2009,7.8,162,795046,James Cameron,English,43.28,Good,22,72.6,230.0
+Titanic,Drama|Romance,1997,7.9,194,1320000,James Cameron,English,56.7,Good,114,305.7,168.2
+Avengers: Endgame,Action|Adventure|Sci-Fi,2019,8.4,181,1250000,Anthony Russo,English,56.45,Very Good,79,323.3,309.2
+Parasite,Drama|Thriller,2019,8.5,132,980000,Bong Joon Ho,Korean,50.0,Very Good,196,394.7,101.4
+3 Idiots,Comedy|Drama,2009,8.4,170,410000,Rajkumar Hirani,Hindi,35.45,Very Good,28,75.2,168.6
+Dangal,Biography|Drama|Sport,2016,8.3,161,210000,Nitesh Tiwari,Hindi,30.15,Very Good,110,331.3,201.2
+Jai Bhim,Crime|Drama,2021,9.0,164,105000,T.J. Gnanavel,Tamil,29.62,Excellent,129,439.5,240.7
+Vikram,Action|Thriller,2022,8.3,174,95000,Lokesh Kanagaraj,Tamil,27.28,Very Good,218,1058.3,385.5
+Leo,Action|Thriller,2023,7.2,164,90000,Lokesh Kanagaraj,Tamil,23.85,Good,222,505.8,127.8
+96,Drama|Romance,2018,8.5,158,82000,C. Prem Kumar,Tamil,27.55,Very Good,82,300.3,266.2
+Soorarai Pottru,Drama,2020,8.7,153,76000,Sudha Kongara,Tamil,28.0,Excellent,210,841.4,300.7
+Kaithi,Action|Thriller,2019,8.4,145,73000,Lokesh Kanagaraj,Tamil,27.02,Very Good,95,152.4,60.4
+Master,Action|Drama,2021,7.3,179,69000,Lokesh Kanagaraj,Tamil,23.62,Good,124,505.1,307.3
+Super Deluxe,Comedy|Drama|Thriller,2019,8.3,176,61000,Thiagarajan Kumararaja,Tamil,26.42,Very Good,107,230.1,115.0
+Kantara,Action|Drama|Mystery,2022,8.6,148,190000,Rishab Shetty,Kannada,30.55,Excellent,111,187.2,68.6
+KGF: Chapter 1,Action|Drama,2018,8.2,156,180000,Prashanth Neel,Kannada,29.1,Very Good,159,886.4,457.5
+RRR,Action|Drama|History,2022,8.0,182,245000,S.S. Rajamouli,Telugu,30.12,Good,138,779.5,464.9
+Baahubali 2,Action|Drama|Fantasy,2017,8.2,167,190000,S.S. Rajamouli,Telugu,29.35,Very Good,157,778.2,395.7
+Drishyam,Crime|Drama|Mystery,2013,8.2,160,310000,Jeethu Joseph,Malayalam,32.35,Very Good,60,164.4,174.0
+Manjummel Boys,Adventure|Drama,2024,8.5,135,62000,Chidambaram,Malayalam,27.05,Very Good,9,16.5,83.3
+The Shawshank Redemption,Drama,1994,9.3,142,2800000,Frank Darabont,English,97.9,Excellent,95,419.0,341.1
+The Godfather,Crime|Drama,1972,9.2,175,1950000,Francis Ford Coppola,English,76.35,Excellent,243,810.8,233.7
+Pulp Fiction,Crime|Drama,1994,8.9,154,2200000,Quentin Tarantino,English,81.7,Excellent,165,319.6,93.7
+Forrest Gump,Drama|Romance,1994,8.8,142,2100000,Robert Zemeckis,English,78.9,Excellent,45,161.0,257.8
+The Matrix,Action|Sci-Fi,1999,8.7,136,2000000,Lana Wachowski,English,76.1,Excellent,137,212.5,55.1
+Gladiator,Action|Drama,2000,8.5,155,1800000,Ridley Scott,English,70.5,Very Good,199,1074.8,440.1
+Whiplash,Drama|Music,2014,8.5,106,980000,Damien Chazelle,English,50.0,Very Good,195,495.0,153.8
