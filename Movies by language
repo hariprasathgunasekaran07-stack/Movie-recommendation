@@ -1,0 +1,10 @@
+language_count = df["Language"].value_counts()
+
+fig = px.pie(
+    values=language_count.values,
+    names=language_count.index,
+    title="🌎 Movies by Language",
+    hole=0.4
+)
+
+fig.show()
