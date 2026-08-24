@@ -1,0 +1,10 @@
+year_count = df["Release_Year"].value_counts().sort_index()
+
+fig = px.line(
+    x=year_count.index,
+    y=year_count.values,
+    markers=True,
+    title="📅 Movies Released by Year"
+)
+
+fig.show()
