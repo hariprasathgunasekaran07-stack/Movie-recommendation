@@ -1,0 +1,11 @@
+fig = px.scatter(
+    df,
+    x="Rating",
+    y="Popularity_Score",
+    size="Votes",
+    color="Language",
+    hover_name="Title",
+    title="⭐ Rating vs Popularity"
+)
+
+fig.show()
