@@ -1,0 +1,11 @@
+fig = px.scatter(
+    df,
+    x="Budget_Million_USD",
+    y="Revenue_Million_USD",
+    size="Votes",
+    color="Language",
+    hover_name="Title",
+    title="💰 Budget vs Revenue"
+)
+
+fig.show()
